@@ -1,0 +1,33 @@
+{
+  "$schema": "https://marketplace.umbraco.com/umbraco-marketplace-schema.json",
+  "Title": "Consentify",
+  "Description": "Cookie consent banner for Umbraco. Add your public token and the Consentify script is printed first in the head of every page, so analytics and marketing tags wait for consent.",
+  "Category": "Analytics & Insights",
+  "AlternateCategory": "Campaign & Marketing",
+  "PackageType": "Integration",
+  "LicenseTypes": [
+    "Free",
+    "Subscription"
+  ],
+  "Tags": [
+    "cookie consent",
+    "cookie banner",
+    "GDPR",
+    "privacy",
+    "consent management"
+  ],
+  "DocumentationUrl": "https://www.consentify.app/docs",
+  "IssueTrackerUrl": "https://github.com/Victoraareskjold/consentify-umbraco/issues",
+  "AuthorDetails": {
+    "Name": "Consentify",
+    "Description": "Consentify is a cookie consent platform built for agencies and the sites they run.",
+    "Url": "https://www.consentify.app",
+    "ImageUrl": "https://www.consentify.app/logo.png"
+  },
+  "Screenshots": [
+    {
+      "ImageUrl": "https://raw.githubusercontent.com/Victoraareskjold/consentify-umbraco/main/screenshots/backoffice.png",
+      "Caption": "Setup steps and a link to the Consentify dashboard, in the Settings section"
+    }
+  ]
+}
